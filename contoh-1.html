@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Halaman Sederhana</title>
+  <style>
+    :root { --bg:#0f172a; --card:#111827; --text:#e5e7eb; --accent:#22c55e; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu;
+    background:linear-gradient(180deg,#0b1022, #0f172a); color:var(--text);}
+    header{padding:24px 16px;border-bottom:1px solid #1f2937;background:#0b1022;position:sticky;top:0}
+    .wrap{max-width:980px;margin:auto;padding:16px}
+    nav a{color:#9ca3af;text-decoration:none;margin-right:12px}
+    nav a:hover{color:#fff}
+    .hero{background:linear-gradient(135deg,#0ea5e922,#22c55e22);border:1px solid #1f2937;
+      border-radius:16px;padding:24px;margin:24px 0}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid #1f2937;
+      background:#111827;color:#e5e7eb;text-decoration:none}
+    .btn:hover{filter:brightness(1.1)}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .card{background:var(--card);border:1px solid #1f2937;border-radius:16px;padding:16px}
+    footer{padding:24px 16px;border-top:1px solid #1f2937;color:#9ca3af}
+    input,button{font:inherit}
+    .row{display:flex;gap:8px;flex-wrap:wrap}
+    input[type="text"]{flex:1;min-width:200px;padding:10px;border-radius:10px;border:1px solid #334155;background:#0b1022;color:#e5e7eb}
+    button{padding:10px 14px;border-radius:10px;border:1px solid #1f2937;background:var(--accent);color:#0b1022;cursor:pointer}
+    button:hover{filter:brightness(1.05)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <strong>Logo</strong>
+      <nav style="float:right">
+        <a href="#beranda">Beranda</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="beranda">
+    <section class="hero">
+      <h1>Halo! 👋</h1>
+      <p>Ini contoh halaman HTML sederhana dengan CSS dan sedikit JavaScript.</p>
+      <a class="btn" href="#fitur">Lihat Fitur</a>
+    </section>
+
+    <section id="fitur">
+      <h2>Fitur Ringkas</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Struktur Semantik</h3>
+          <p>Menggunakan <code>header</code>, <code>main</code>, <code>section</code>, <code>article</code>, dan <code>footer</code>.</p>
+        </article>
+        <article class="card">
+          <h3>Desain Responsif</h3>
+          <p>Grid otomatis menyesuaikan ukuran layar.</p>
+        </artic
